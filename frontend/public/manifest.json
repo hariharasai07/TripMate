@@ -1,0 +1,16 @@
+{
+  "name": "TripMate – Group Travel Financial Manager",
+  "short_name": "TripMate",
+  "description": "Single-admin group travel expense and common fund management system",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f766e",
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

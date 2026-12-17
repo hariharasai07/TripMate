@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+
+# Build files
+dist/
+build/
+*.tsbuildinfo
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# MongoDB database files
+mongodb-data/
+test-mongodata/
+*.wt
+*.bson
+
+# Logs
+*.log
+logs/
+
+# Testing
+coverage/
+
+# Temporary files
+tmp/
+temp/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+.idea/
